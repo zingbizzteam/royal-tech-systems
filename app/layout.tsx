@@ -35,6 +35,15 @@ export default function RootLayout({
         <Header />
         {children}
         <Footer />
+        <a
+          href="https://wa.me/919385413685"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="fixed bottom-6 right-6 z-50 animate-pop-in hover:scale-110 transition-transform duration-300 drop-shadow-lg"
+          aria-label="Chat with us on WhatsApp"
+        >
+          <img src="/whatsapp.svg" alt="WhatsApp" className="w-14 h-14" />
+        </a>
       </body>
     </html>
   );
